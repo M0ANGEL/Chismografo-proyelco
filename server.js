@@ -194,5 +194,5 @@ io.on('connection', (socket) => {
 
 const PORT = process.env.PORT || 5001;
 server.listen(PORT, () => {
-  console.log(`🔥 Servidor corriendo en http://localhost:${PORT}`);
+  console.log(`🔥Servidor corriendo en http://localhost:${PORT}`);
 });
